@@ -18,4 +18,4 @@ def calculate_result(marks):
         "average": average,
         "status": status
     }
-
+# Checking that Jenkins detects a GitHub push
